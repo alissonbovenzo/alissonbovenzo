@@ -1,0 +1,19 @@
+{
+  "name": "alissonbovenzo-profile",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "fetch": "node src/fetch.ts",
+    "render": "node src/render.ts",
+    "readme": "node src/fetch.ts && node src/render.ts"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "sharp": "^0.35.5",
+    "simple-icons": "^16.33.0",
+    "subset-font": "^2.9.0"
+  }
+}

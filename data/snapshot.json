@@ -1,0 +1,150 @@
+{
+	"intro": "",
+	"projects": [
+		{
+			"name": "nfc-writer",
+			"repo": "alissonbovenzo/nfc-writer",
+			"kind": "Python CLI",
+			"description": "Lê e grava números em cartões RFID 13.56 MHz com o leitor ACR122U (MIFARE Classic e NTAG21x).",
+			"tagline": "leitura e gravação NFC",
+			"install": "git clone nfc-writer",
+			"stars": "0",
+			"href": "https://github.com/alissonbovenzo/nfc-writer",
+			"logo": "siPython"
+		},
+		{
+			"name": "albion",
+			"repo": "alissonbovenzo/albion",
+			"kind": "Discord bot",
+			"description": "Bot de Discord feito com discord.js.",
+			"tagline": "bot de Discord",
+			"install": "git clone albion",
+			"stars": "0",
+			"href": "https://github.com/alissonbovenzo/albion",
+			"logo": "siDiscord"
+		},
+		{
+			"name": "bovenzo-cli",
+			"repo": "alissonbovenzo/bovenzo-cli",
+			"kind": "Python CLI",
+			"description": "CLI em Python para automatizar tarefas repetitivas, como subir um servidor HTTP na pasta atual.",
+			"tagline": "automação de tarefas",
+			"install": "git clone bovenzo-cli",
+			"stars": "0",
+			"href": "https://github.com/alissonbovenzo/bovenzo-cli",
+			"logo": "siPython"
+		},
+		{
+			"name": "chat-consumidor",
+			"repo": "alissonbovenzo/chat-consumidor",
+			"kind": "React app",
+			"description": "Aplicação web em React (Create React App) com rotas e JWT.",
+			"tagline": "app React",
+			"install": "git clone chat-consumidor",
+			"stars": "0",
+			"href": "https://github.com/alissonbovenzo/chat-consumidor",
+			"logo": "siReact"
+		},
+		{
+			"name": "bot-teams-notify-pullrequest",
+			"repo": "alissonbovenzo/bot-teams-notify-pullrequest",
+			"kind": "Python bot",
+			"description": "Bot que recebe webhooks de um repositório e avisa no Microsoft Teams quando a ação acontece.",
+			"tagline": "bot do Teams",
+			"install": "git clone bot-teams-notify-pullrequest",
+			"stars": "0",
+			"href": "https://github.com/alissonbovenzo/bot-teams-notify-pullrequest",
+			"logo": "siPython"
+		},
+		{
+			"name": "astrahus",
+			"repo": "alissonbovenzo/astrahus",
+			"kind": "Python web",
+			"description": "Aplicação web em Python com templates, usuários e banco de dados.",
+			"tagline": "app web em Python",
+			"install": "git clone astrahus",
+			"stars": "0",
+			"href": "https://github.com/alissonbovenzo/astrahus",
+			"logo": "siPython"
+		},
+		{
+			"name": "alissonbovenzo.github.io",
+			"repo": "alissonbovenzo/alissonbovenzo.github.io",
+			"kind": "Blog · Hexo",
+			"description": "Blog pessoal: tecnologia, startups e MVPs.",
+			"tagline": "blog pessoal",
+			"install": "git clone alissonbovenzo.github.io",
+			"stars": "0",
+			"href": "https://github.com/alissonbovenzo/alissonbovenzo.github.io",
+			"logo": "siHexo"
+		},
+		{
+			"name": "test-ypse",
+			"repo": "alissonbovenzo/test-ypse",
+			"kind": "Web app",
+			"description": "Aplicação de teste para a empresa Ypse.",
+			"tagline": "teste para a Ypse",
+			"install": "git clone test-ypse",
+			"stars": "0",
+			"href": "https://github.com/alissonbovenzo/test-ypse",
+			"logo": "siJavascript"
+		},
+		{
+			"name": "science-machine",
+			"repo": "alissonbovenzo/science-machine",
+			"kind": "JavaScript",
+			"description": "A beautiful science machine for dummies and experts!",
+			"tagline": "algoritmos",
+			"install": "git clone science-machine",
+			"stars": "0",
+			"href": "https://github.com/alissonbovenzo/science-machine",
+			"logo": "siJavascript"
+		}
+	],
+	"posts": [
+		{
+			"title": "Desvendando os mistérios do SCRUM",
+			"url": "https://alissonbovenzo.github.io/2022/12/29/uma-abordagem-simples-sobre-scrum/",
+			"date": "2022-12-29",
+			"description": "",
+			"reading_time": 5
+		},
+		{
+			"title": "Pensando no mundo",
+			"url": "https://alissonbovenzo.github.io/2022/12/08/hello-world/",
+			"date": "2022-12-08",
+			"description": "",
+			"reading_time": 1
+		}
+	],
+	"mau": null,
+	"stars": 0,
+	"issues": {
+		"count": 0,
+		"query": "user:alissonbovenzo is:public archived:false is:open is:issue"
+	},
+	"prs": {
+		"count": 0,
+		"query": "user:alissonbovenzo is:public archived:false is:open is:pr draft:false"
+	},
+	"github": {
+		"created_at": "2012-10-02T02:25:07Z",
+		"followers": 44,
+		"public_repos": 35,
+		"own_repos": 11,
+		"forks": 24,
+		"prs": 25,
+		"prs_merged": 8,
+		"year": 2026,
+		"contributions_year": 1982,
+		"contributions_all": 5012,
+		"streak_current": 5,
+		"streak_longest": 11,
+		"languages": {
+			"JavaScript": 45258,
+			"Python": 21222,
+			"HTML": 8351,
+			"CSS": 1875
+		}
+	}
+}

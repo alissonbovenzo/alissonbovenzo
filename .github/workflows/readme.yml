@@ -1,0 +1,52 @@
+name: readme
+
+on:
+  # Every 5 hours, which also moves the contribution city between day and night
+  # (São Paulo time).
+  schedule:
+    - cron: "23 */5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["src/**", "package.json", "package-lock.json", ".github/workflows/readme.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Regenerate README
+        run: npm run readme
+        env:
+          # The workflow token reads public data only, so the profile shows
+          # what any visitor sees (no private contributions).
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit changes
+        run: |
+          git add README.md assets data
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile"
+          # If main moved during the run, replay this commit on top, keeping
+          # the freshly generated files on conflict.
+          for i in 1 2 3; do
+            git push && exit 0
+            git fetch origin main
+            git rebase -X theirs origin/main || { git rebase --abort; exit 1; }
+          done
+          exit 1
